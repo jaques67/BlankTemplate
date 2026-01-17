@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src\BlankTemplate.Api\BlankTemplate.Api.csproj" />
+    <Project Path="src\BlankTemplate.Blazor\BlankTemplate.Blazor.csproj" />
+    <Project Path="src\BlankTemplate.Core\BlankTemplate.Core.csproj" />
+    <Project Path="src\BlankTemplate.Infrastructure\BlankTemplate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests\BlankTemplate.ApiTests\BlankTemplate.ApiTests.csproj" />
+    <Project Path="tests\BlankTemplate.UnitTests\BlankTemplate.UnitTests.csproj" />
+  </Folder>
+</Solution>
